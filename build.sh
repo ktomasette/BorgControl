@@ -6,7 +6,7 @@ SCRIPT_DIR="$(cd "$(dirname "$0")" && pwd)"
 APP_NAME="BorgControl"
 BUILD_DIR="$SCRIPT_DIR/build"
 APP_DIR="$BUILD_DIR/$APP_NAME.app/Contents"
-AVATAR="$SCRIPT_DIR/../avatar.jpg"
+AVATAR="$SCRIPT_DIR/avatar.jpg"
 
 echo "🔲 Building $APP_NAME..."
 
